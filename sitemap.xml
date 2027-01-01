@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://samhendersonpalmer.github.io/OpenCareDashboard/dashboard.html</loc>
+    <lastmod>2027-01-01T17:13:21.944Z</lastmod>
+  </url>
+  <url>
     <loc>https://samhendersonpalmer.github.io/OpenCareDashboard/index.html</loc>
-    <lastmod>2026-12-31T17:02:30.072Z</lastmod>
+    <lastmod>2027-01-01T17:13:21.944Z</lastmod>
   </url>
   <url>
     <loc>https://samhendersonpalmer.github.io/OpenCareDashboard/about.html</loc>
-    <lastmod>2026-12-31T17:02:30.071Z</lastmod>
-  </url>
-  <url>
-    <loc>https://samhendersonpalmer.github.io/OpenCareDashboard/dashboard.html</loc>
-    <lastmod>2026-12-31T17:02:30.071Z</lastmod>
+    <lastmod>2027-01-01T17:13:21.944Z</lastmod>
   </url>
 </urlset>
